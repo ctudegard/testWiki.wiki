@@ -1,8 +1,8 @@
 # Welcome to the testWiki wiki!
-## This is a test for my new wiki!
+## Sprint 1
 
-## Kravspecifikation
-## Daily scrums
+### Kravspecifikation
+### Daily scrums
 5 april 2024
 | Medlem | Vad har ni gjort? | Vad ska ni göra? | Vilka problem har ni stött på?|
 | ------------- | ------------- | ------------- | ------------- | 
@@ -15,6 +15,7 @@
 |Hugo|Dolibarr installation, använde lite började på genomlysning|fortsätta bli bekant med dolibarr, dokument för testning|
 |Ailin|Dolibarr installation och kollat på dokumenten|fortsätta med dolibarr|Dolibarr vad som ska skrivas in|
 
+9 april 2024
 | Medlem | Vad har ni gjort? | Vad ska ni göra? | Vilka problem har ni stött på?|
 | ------------- | ------------- | ------------- | ------------- | 
 |Cornelia||||
