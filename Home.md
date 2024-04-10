@@ -1,4 +1,4 @@
-[Klicka här ]("C:\Users\Cornelia\Pictures\IMG_2527.JPG")
+[Klicka här ](https://github.com/ctudegard/testWiki/assets/117738315/95122f83-8602-4500-95d7-864fb1e9dc49)
 
 # Welcome to the testWiki wiki!
 ## Sprint 1
