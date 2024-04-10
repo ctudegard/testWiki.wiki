@@ -29,4 +29,4 @@
 
 https://trello.com/invite/b/HDiq8pRp/ATTIa3b8659a502be2fa3f0aebac1a8b566bB994B744/sprint-1  
 
- ![Tux, the Linux mascot]("C:\Users\Cornelia\Pictures\IMG_2527.JPG")
+![IMG_2527](https://github.com/ctudegard/testWiki/assets/117738315/95122f83-8602-4500-95d7-864fb1e9dc49)
