@@ -1,3 +1,5 @@
+[Klicka här ]("C:\Users\Cornelia\Pictures\IMG_2527.JPG")
+
 # Welcome to the testWiki wiki!
 ## Sprint 1
 
